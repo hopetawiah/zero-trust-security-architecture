@@ -1,27 +1,33 @@
 # Source Notes
 
-This GitHub package was prepared directly from the uploaded MPhil thesis document.
+This repository package was prepared from the revised MPhil thesis:
 
-## Source-derived materials
+**A Simulation-Based Analysis of Perimeter-Based and Zero Trust Security Architecture for Enhancing Cybersecurity Resilience in Higher Education Institutions**
 
-- research title, programme and institution
-- objectives and methodology
-- CICIDS2017 file selection and dataset counts
-- architecture assumptions
-- evaluation metrics
-- Chapters 4–6 quantitative results
-- embedded thesis figures
+Ghana Communication Technology University, June 2026.
+
+## Materials derived from the thesis
+
+- research framing and objectives
+- selected CICIDS2017 files and record counts
+- architecture representations
+- Random Forest configuration
+- 0.50 and 0.35 architecture-specific thresholds
+- Tables 4.6–4.12 results
+- architecture diagrams
 - Appendix E Python simulation code
-- Appendix F manuscript-submission record
 
-## Code reconstruction
+## Result figures
 
-`code/zero_trust_simulation.py` was reconstructed from the paragraph-level source code in Appendix E.
+The repository result figures were regenerated from the revised thesis tables to make the public repository consistent with the final tabulated values.
 
-One DOCX visual line-wrap in the key `Containment Effectiveness (%)` was repaired so the file is syntactically valid Python.
+## Confusion-matrix source note
 
-The reconstructed script was validated with Python `compile()` and produced **zero syntax errors**.
+The revised thesis contains inconsistent confusion-matrix counts between some narrative text / embedded figures and the final tabulated results. This repository uses the values in Tables 4.8 and 4.9, which also align with the threshold-sensitivity table and the architecture-metric calculations:
 
-## Important caution
+- Perimeter: TP 66,668; FN 172; FP 81; TN 319,399
+- Zero Trust: TP 66,733; FN 107; FP 155; TN 319,325
 
-Detection time and attack spread are explicitly documented in the thesis as simulation-based indicators, rather than direct measurements from CICIDS2017 or a live university network. The GitHub README preserves that limitation.
+## Publication material
+
+Publication/submission material is intentionally excluded from this public repository package.

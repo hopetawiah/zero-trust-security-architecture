@@ -1,0 +1,3 @@
+Architecture,Breach Success Rate (%),Detection Time (ms),Containment Effectiveness (%),Attack Spread (nodes)
+Perimeter-Based Security,0.2573,530.76,99.7427,12.0
+Zero Trust Security,0.1601,145.44,99.8399,3.5

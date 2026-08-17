@@ -1,0 +1,3 @@
+Architecture,Accuracy,Precision,Recall,F1-score
+Perimeter-Based Security,0.9993,0.9988,0.9974,0.9981
+Zero Trust Security,0.9993,0.9977,0.9984,0.998
